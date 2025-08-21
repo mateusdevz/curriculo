@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mateus Costa</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        .roboto {
+            font-family: "Roboto", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 400;
+            font-style: normal;
+            font-variation-settings:
+                "wdth" 100;
+        }
+
+        .body {
+            background-color: #71717b;
+            display: flex;
+            justify-content: center;
+        }
+
+        .container {
+            background-color: #FFF;
+            max-width: 90vh;
+            width: 100%;
+            min-height: 100vh;
+            padding: 5vh;
+            overflow-y: scroll;
+        }
+
+        .titulo {
+            font-size: 24px;
+        }
+
+        .titulo-secao {
+            border-bottom: 2px solid #000;
+            margin-bottom: 1vh;
+        }
+
+        .subtitulo {
+            font-size: 18px;
+        }
+
+        .container-dados {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .foto {
+            width: 12vh;
+            height: 12vh;
+        }
+
+        .lista {
+            list-style: none;
+        }
+
+        .margin-top-padrao {
+            margin-top: .50rem;
+        }
+
+        .contatos {
+            display: flex;
+            max-width: 23vw;
+            justify-content: space-between;
+        }
+
+        .contatos__item {
+            font-size: .900rem;
+        }
+
+        .contatos__item:not(:first-child) {
+            margin-left: 10px;
+        }
+
+        .contatos__item::before {
+            content: '';
+            display: inline-block;
+            width: .50rem;
+            height: .50rem;
+            background-color: #71717b;
+            border-radius: 50px;
+        }
+
+        .secoes {
+            margin-top: 8vh;
+        }
+
+        .container__titulo-experiencia {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+        }
+
+        .experiencia:not(:first-child) {
+            margin-top: 30px;
+        }
+
+        .experiencia__responsabilidades-titulo {
+            color: #71717b;
+            font-weight: bold;
+        }
+
+        .habilidades__container {
+            display: flex;
+        }
+
+        .habilidade {
+            background-color: lightgray;
+            border-radius: 10px;
+            padding: 8px;
+        }
+
+        .habilidade:not(:first-child) {
+            margin-left: 10px;
+        }
+
+        .habilidade:hover {
+            background-color: #000;
+            color: #FFF;
+        }
+    </style>
+</head>
+
+<body class="body">
+    <div class="container">
+        <header class="container-dados roboto">
+            <div class="dados">
+                <h1 class="titulo">Mateus Costa</h1>
+                <h2 class="subtitulo margin-top-padrao">Analista desenvolvedor sênior</h2>
+
+                <ul class="contatos lista margin-top-padrao ">
+                    <li class="contatos__item">
+                        mhenrique977@gmail.com
+                    </li>
+                    <li class="contatos__item">
+                        1196627-2018
+                    </li>
+                </ul>
+            </div>
+            <img class="foto" src="./eu.png" alt="">
+        </header>
+
+        <main class="roboto">
+            <section class="secoes">
+                <h3 class="titulo titulo-secao">Sobre</h3>
+                <p class="texto-sobre">
+                    Com mais de 7 anos de experiência profissional no ramo de tecnologia, sou um desenvolvedor
+                    full-stack atuante principalmente no
+                    ramo financeiro, trabalhando para grandes bancos como <b>Itaú</b> e <b>Santander</b>, e
+                    outras fintechs. A
+                    tecnologia que mais usei nesses anos foi o
+                    Javascript, tanto no front-end quanto no back-end, mas também atuei nas mais variadas tecnologias,
+                    principalmente quando o assunto é projetos pessoais.
+
+                </p>
+            </section>
+
+            <section class="secoes">
+                <h3 class="titulo titulo-secao">
+                    Experiências
+                </h3>
+                <div class="experiencias__container">
+                    <div class="experiencia">
+                        <div class="container__titulo-experiencia">
+                            <h4 class="titulo__experiencia">Rede</h4>
+                            <span class="data__experiencia">Mar 2024 - Presente</span>
+                        </div>
+                        <div class="experiencia__responsabilidades">
+                            <p class="experiencia__responsabilidades-titulo">Responsabilidades</p>
+                            <p class="experiencia__responsabilidades-texto">
+                                Responsável pelo fluxo do relatório de recebimentos do portal do cliente da Rede.
+                                Envolvido também nos temas
+                                relacionados a modernização dos fluxos, como a criação de MFEs relacionados ao fluxo de
+                                relatórios de recebimentos e
+                                demais modernizações.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="experiencia">
+                        <div class="container__titulo-experiencia">
+                            <h4 class="titulo__experiencia">Solutis</h4>
+                            <span class="data__experiencia">Jan 2023 - Mar 2024</span>
+                        </div>
+                        <div class="experiencia__responsabilidades">
+                            <p class="experiencia__responsabilidades-titulo">Responsabilidades</p>
+                            <p class="experiencia__responsabilidades-texto">
+                                Resposável por alguns fluxos do app do Santander.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="experiencia">
+                        <div class="container__titulo-experiencia">
+                            <h4 class="titulo__experiencia">Itaú</h4>
+                            <span class="data__experiencia">Maio 2022 - Nov 2022</span>
+                        </div>
+                        <div class="experiencia__responsabilidades">
+                            <p class="experiencia__responsabilidades-titulo">Responsabilidades</p>
+                            <p class="experiencia__responsabilidades-texto">
+                                Resposável pela ferramenta de geração de propostas para clientes do banco.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="secoes">
+                <h3 class="titulo titulo-secao">
+                    Formações
+                </h3>
+
+                <div class="experiencias__container">
+                    <div class="experiencia">
+                        <div class="container__titulo-experiencia">
+                            <h4 class="titulo__experiencia">PUC</h4>
+                            <span class="data__experiencia">2017 - Incompleto</span>
+                        </div>
+                        <div class="experiencia__responsabilidades">
+                            <p class="experiencia__responsabilidades-texto">
+                                Ciência da computação
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="secoes">
+                <h3 class="titulo titulo-secao">
+                    Habilidades
+                </h3>
+
+                <div class="habilidades__container">
+                    <div class="habilidade">Javascript</div>
+                    <div class="habilidade">Angular</div>
+                    <div class="habilidade">HTML</div>
+                    <div class="habilidade">CSS 3</div>
+                    <div class="habilidade">Node.js</div>
+                    <div class="habilidade">Next.js</div>
+                    <div class="habilidade">Postgres</div>
+                    <div class="habilidade">Jest</div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+</body>
+
+</html>
